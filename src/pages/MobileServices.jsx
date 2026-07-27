@@ -157,12 +157,16 @@ export default function MobileServices() {
         </div>
       </div>
 
+
+
       {/* ОСНОВНОЙ БЛОК: ОСТРОВОК (20%) + КАРТОЧКИ В (80%) */}
       <div className="max-w-7xl mx-auto px-4 relative mt-12">
         
         <hr className="border-t-2 border-gray-200 absolute w-[calc(100%-2rem)] top-0 left-4 z-0" />
 
         <div className="flex flex-col lg:flex-row items-start justify-start gap-6 relative z-10 pt-0">
+
+          
           
           {/* Левая часть (~20% ширины): ОСТРОВОК С ВЫБОРОМ ПАКЕТА */}
           <div className="w-full lg:w-1/4 bg-white border-t-0 border-x border-b border-gray-200 shadow-md rounded-b-2xl p-6 flex flex-col items-center shrink-0">
