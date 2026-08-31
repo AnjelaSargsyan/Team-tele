@@ -52,7 +52,7 @@ export default function Home({ setCurrentPage }) {
     },
     {
       id: 6,
-      bgColor: "bg-[rgb(2,39,58)]",
+      bgColor: "bg-[rgb(7, 24, 33)]",
       image: "https://www.telecomarmenia.am/images/advanced_slider/2/17574203779594.jpeg",
       fullWidthImage: true
     },

@@ -5,7 +5,7 @@ import About from "./pages/About";
 import News from "./pages/News";
 import Support from "./pages/Support";
 import Devices from "./pages/Devices";
-import MobileServices from "./pages/MobileServices";
+import MobileServices from "./pages/mobileServices";
 import Profile from "./pages/Profile";
 
 function App() {
@@ -13,15 +13,16 @@ function App() {
     <Router>
       <div className="w-full min-h-screen bg-white text-[#0B2545]">
         {/* Navigation */}
-        <nav className="flex gap-6 px-6 py-4 bg-[#0B2545] text-white">
-          <Link to="/">Գլխավոր</Link>
-          <Link to="/about">Մեր մասին</Link>
-          <Link to="/news">Նորություններ</Link>
-          <Link to="/support">Օգնություն</Link>
-          <Link to="/devices">Սարքեր</Link>
-          <Link to="/mobileservices">Բջջային ծառայություններ</Link>
-          <Link to="/profile">Անձնական հաշիվ</Link>
-        </nav>
+       <nav className="flex justify-center gap-6 px-6 py-4 bg-[#0B2545] text-white">
+  <Link to="/">Գլխավոր</Link>
+  <Link to="/about">Մեր մասին</Link>
+  <Link to="/news">Նորություններ</Link>
+  <Link to="/support">Օգնություն</Link>
+  <Link to="/devices">Սարքեր</Link>
+  <Link to="/mobileservices">Բջջային ծառայություններ</Link>
+  <Link to="/profile">Անձնական հաշիվ</Link>
+</nav>
+
 
         {/* Routes */}
         <Routes>

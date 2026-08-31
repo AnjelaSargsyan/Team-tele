@@ -1,7 +1,8 @@
 ﻿import React, { useState } from "react";
 import { translations } from "./translations";
+import ChatWidget from "./chat";
 
-export default function LoginPage() {
+export default function Profile() {
   const [lang, setLang] = useState("hy"); // default Armenian
   const t = translations[lang];
 
@@ -37,6 +38,8 @@ export default function LoginPage() {
           className="w-full h-full object-cover"
         />
       </div>
+
+      <ChatWidget />
     </div>
   );
 }

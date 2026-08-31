@@ -1,4 +1,7 @@
-﻿export default function Footer({ setCurrentPage }) {
+﻿import { Link } from "react-router-dom";
+
+export default function Footer({ setCurrentPage }) 
+{
   return (
     <footer className="bg-slate-900 text-white mt-auto py-12 px-6 border-t border-slate-800">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-8">
@@ -7,7 +10,10 @@
         <div>
           <h5 className="font-bold text-gray-400 mb-3 text-sm uppercase">Ընկերության մասին</h5>
           <ul className="space-y-2 text-sm text-gray-300">
-            <li className="hover:text-white cursor-pointer">Մեր մասին</li>
+            <li className="hover:text-white cursor-pointer">
+  <Link to="/about">Մեր մասին</Link>
+</li>
+
             <li className="hover:text-white cursor-pointer">Կապի թանգարան</li>
             <li className="hover:text-white cursor-pointer">Նորություններ</li>
             <li className="hover:text-white cursor-pointer">Աշխատանք Տելեկոմ Արմենիայում</li>
