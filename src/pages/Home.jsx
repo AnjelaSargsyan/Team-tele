@@ -52,7 +52,7 @@ export default function Home({ setCurrentPage }) {
     },
     {
       id: 6,
-      bgColor: "bg-[rgb(2,39,58)]",
+      bgColor: "bg-[rgb(7, 24, 33)]",
       image: "https://www.telecomarmenia.am/images/advanced_slider/2/17574203779594.jpeg",
       fullWidthImage: true
     },
@@ -270,25 +270,17 @@ export default function Home({ setCurrentPage }) {
         </div>
       </section>
 
-      {/* ⚪ БЫСТРАЯ НАВИГАЦИЯ */}
-      <section className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 px-4 sm:px-6">
-        <div onClick={() => setCurrentPage('devices')} className="bg-white p-4 sm:p-6 rounded-xl shadow-sm border text-center cursor-pointer hover:shadow-md transition">
-          <Smartphone className="mx-auto text-[#004B6E] mb-2 w-5 h-5 sm:w-6 sm:h-6" />
-          <span className="font-semibold text-xs sm:text-sm">Գնեք սմարթֆոն</span>
-        </div>
-        <div onClick={() => setCurrentPage('fixed')} className="bg-white p-4 sm:p-6 rounded-xl shadow-sm border text-center cursor-pointer hover:shadow-md transition">
-          <Tv className="mx-auto text-[#004B6E] mb-2 w-5 h-5 sm:w-6 sm:h-6" />
-          <span className="font-semibold text-xs sm:text-sm">Հեռուստատեսություն</span>
-        </div>
-        <div onClick={() => setCurrentPage('news')} className="bg-white p-4 sm:p-6 rounded-xl shadow-sm border text-center cursor-pointer hover:shadow-md transition">
-          <div className="text-[#FF4B4B] font-bold text-base sm:text-lg mb-1 sm:mb-2">5G</div>
-          <span className="font-semibold text-xs sm:text-sm">Ծածկույթի քարտ</span>
-        </div>
-        <div onClick={() => setCurrentPage('profile')} className="bg-white p-4 sm:p-6 rounded-xl shadow-sm border text-center cursor-pointer hover:shadow-md transition">
-          <div className="text-emerald-600 font-bold text-base sm:text-lg mb-1 sm:mb-2">⚡</div>
-          <span className="font-semibold text-xs sm:text-sm">Արագ վճարում</span>
-        </div>
-      </section>
+ <div className="w-full h-64 bg-gradient-to-br from-[#004B6E] to-[#0077A2] flex flex-col items-center justify-center text-white gap-4 rounded-lg shadow-lg">
+  <h2 className="text-2xl font-bold">Դարձե՛ք Team բաժանորդ</h2>
+  <p className="text-center text-base max-w-md">
+    Միացե՛ք մեզ ձեր համարով և օգտվեք Team-ի բոլոր առավելություններից:
+  </p>
+  <button className="bg-red-600 text-white px-5 py-2 rounded-md hover:bg-red-700 transition">
+    Միանալ
+  </button>
+</div>
+
+
 
     </div>
   );
