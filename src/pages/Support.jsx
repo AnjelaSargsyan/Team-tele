@@ -1,11 +1,15 @@
 ﻿import React from 'react';
+import { auth, provider, db } from "./firebase-config";
+
+import ChatButton from "./chatButton"; 
+
 
 export default function Support() {
   return (
     <div className="max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-2 gap-8">
       <div className="space-y-6">
         <h1 className="text-3xl font-bold text-[#004B6E]">Հաճախորդների սպասարկում</h1>
-        <p className="text-gray-600">Հարցեր ունե՞ք կամ դժվարությունների հանդիպո՞ւם եք։ Կապ հաստատեք մեզ հետ՝ օգտվելով ձեզ հարմար եղանակից։</p>
+        <p className="text-gray-600">Հարցեր ունե՞ք կամ դժվարությունների հանդիպո՞ւմ եք։ Կապ հաստատեք մեզ հետ՝ օգտվելով ձեզ հարմար եղանակից։</p>
         <div className="p-4 bg-white border rounded-xl shadow-sm space-y-2">
           <p className="font-bold text-slate-800">📞 Միասնական համար։</p>
           <p className="text-xl font-bold text-[#FF4B4B]">100 (Բջջային հեռախոսներից անվճար)</p>
@@ -23,6 +27,9 @@ export default function Support() {
           <li>📍 Հյուսիսային մասնաճյուղ՝ 24 Prospekt Mira (10:00 – 20:00)</li>
         </ul>
       </div>
+
+      {/* Chat icon + popup */}
+      <ChatButton />
     </div>
   );
 }
